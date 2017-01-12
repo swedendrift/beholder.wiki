@@ -15,7 +15,7 @@ To install the cordova command-line tool, follow these steps:
 ###Create the Application
 
 Go to the directory where you maintain your source code, and create a cordova project and create a new app.
-  
+
      `$ cordova create beholder com.swedendrift.beholder Beholder`
 
 ###Create Application Syntax
