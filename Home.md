@@ -1,11 +1,12 @@
-Installing Cordova
-Installing the Cordova CLI
+Installing Cordova  
+
+Installing the Cordova CLI  
+
 To install the cordova command-line tool, follow these steps:
 
++ Download and install Node.js. On installation you should be able to invoke node and npm on your command line.
 
-* Download and install Node.js. On installation you should be able to invoke node and npm on your command line.
-
-* Install the cordova module using npm utility of Node.js. The cordova module will automatically be downloaded by the npm utility.
++ Install the cordova module using npm utility of Node.js. The cordova module will automatically be downloaded by the npm utility.
 
      $ sudo npm install -g cordova
 
