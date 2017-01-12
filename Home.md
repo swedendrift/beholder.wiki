@@ -12,7 +12,7 @@ To install the cordova command-line tool, follow these steps:
 
      `$ sudo npm install -g cordova`
 
-###Create the Application
+##Create the Application
 
 Go to the directory where you maintain your source code, and create a cordova project and create a new app.
 
@@ -21,27 +21,36 @@ Go to the directory where you maintain your source code, and create a cordova pr
 ###Create Application Syntax
 
 This creates the required directory structure for your cordova app. By default, the cordova create script generates a skeletal web-based application whose home page is the project's www/index.html file.
-cordova create path [id [name]]
 
-Add Platforms
+     `cordova create path [id [name]]`
+
+##Add Platforms
+
 All subsequent commands need to be run within the project's directory, or any subdirectories:
-$ cd beholder
+
+     `$ cd beholder`
+
 Add the platforms that you want to target your app. We will add the 'ios' and 'android' platform and ensure they get saved to config.xml:
-$ cordova platform add ios --save
+
+     `$ cordova platform add ios --save`
+
 To check your current set of platforms:
-$ cordova platform ls
+
+     `$ cordova platform ls`
+
 Running commands to add or remove platforms affects the contents of the project's platforms directory, where each specified platform appears as a subdirectory. you should not edit any files in the platform directory.
 
-Install pre-requisites for building
+###Install pre-requisites for building
+
 To build and run apps, you need to install SDKs for each platform you wish to target. Alternatively, if you are using browser for development you can use browser platform which does not require any platform SDKs.  To check if you satisfy requirements for building the platform:
 $ cordova requirements
 
-Requirements check results for ios:
-Apple OS X: not installed
-Cordova tooling for iOS requires Apple OS X
-Error: Some of requirements check failed
+    `Requirements check results for ios:`
+    `Apple OS X: not installed`
+    `Cordova tooling for iOS requires Apple OS X`
+    `Error: Some of requirements check failed`
 
-Build the App
+##Build the App
 By default, cordova create script generates a skeletal web-based application whose start page is the project's www/index.html file. Any initialization should be specified as part of the deviceready event handler defined in www/js/index.js.  Run the following command to build the project for ios:
 $ cordova build ios
 
