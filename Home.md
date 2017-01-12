@@ -1,6 +1,8 @@
-Installing Cordova  
+#BEHOLDER
 
-Installing the Cordova CLI  
+##Installing Cordova  
+
+###Installing the Cordova CLI  
 
 To install the cordova command-line tool, follow these steps:
 
@@ -8,13 +10,16 @@ To install the cordova command-line tool, follow these steps:
 
 + Install the cordova module using npm utility of Node.js. The cordova module will automatically be downloaded by the npm utility.
 
-     $ sudo npm install -g cordova
+     `$ sudo npm install -g cordova`
 
-Create the App
-Go to the directory where you maintain your source code, and create a cordova project and create a new app.  
-$ cordova create beholder com.swedendrift.beholder Beholder
+###Create the Application
 
-Create App Syntax
+Go to the directory where you maintain your source code, and create a cordova project and create a new app.
+  
+     `$ cordova create beholder com.swedendrift.beholder Beholder`
+
+###Create Application Syntax
+
 This creates the required directory structure for your cordova app. By default, the cordova create script generates a skeletal web-based application whose home page is the project's www/index.html file.
 cordova create path [id [name]]
 
