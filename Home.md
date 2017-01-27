@@ -64,14 +64,14 @@ Error ios 10 needs code signing.  There is an unpublished fix that can solve the
 And you need to add a build.json file to your project root that looks like this
 
 `{`
-  `"ios": {`
-    `"debug": {`
-      `"developmentTeam": "YOURTEAMID"`
-    `},`
-    `"release": {`
-      `"developmentTeam": "YOURTEAMID"`
-    `}`
-  `}`
+`  "ios": {`
+`    "debug": {`
+`      "developmentTeam": "YOURTEAMID"`
+`    },`
+`    "release": {`
+`      "developmentTeam": "YOURTEAMID"`
+`    }`
+`  }`
 `}`
 
 You can get a Team ID here: [https://developer.apple.com/account/#/membership](https://developer.apple.com/account/#/membership)
@@ -93,7 +93,7 @@ For the app to access device-level features, you need to add plugins.  Run the f
 
 `$ cordova plugin add cordova-plugin-geolocation`
 
-##Gotchas 
+###Gotchas 
 * CORS
 * IOS security and http-equiv="Content-Security-Policy”
 * Cordova.js is missing!
