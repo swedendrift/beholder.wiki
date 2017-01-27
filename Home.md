@@ -13,19 +13,19 @@ To install the cordova command-line tool, visit the [Cordova project website](ht
 
      `$ sudo npm install cordova --save-dev`
 
-##Create the Application
+###Create the Application
 
 Go to the directory where you maintain your source code, and create a cordova project and create a new app.
 
      `$ cordova create beholder com.swedendrift.beholder Beholder`
 
-###Create Application Syntax
+####Create Application Syntax
 
 This creates the required directory structure for your cordova app. By default, the cordova create script generates a skeletal web-based application whose home page is the project's www/index.html file.
 
      `cordova create path [id [name]]`
 
-##Add Platforms
+###Add Platforms
 
 All subsequent commands need to be run within the project's directory, or any subdirectories:
 
@@ -41,7 +41,7 @@ To check your current set of platforms:
 
 Running commands to add or remove platforms affects the contents of the project's platforms directory, where each specified platform appears as a subdirectory. you should not edit any files in the platform directory.
 
-###Install pre-requisites for building
+####Install pre-requisites for building
 
 To build and run apps, you need to install SDKs for each platform you wish to target. Alternatively, if you are using browser for development you can use browser platform which does not require any platform SDKs.  To check if you satisfy requirements for building the platform:
 $ cordova requirements
@@ -51,13 +51,34 @@ $ cordova requirements
     `Cordova tooling for iOS requires Apple OS X`
     `Error: Some of requirements check failed`
 
-##Build the App
+###Build the App
 
 Run the following command to build the project:
 
 `$ cordova build ios`
 
-##Test the App
+Error ios 10 needs code signing.  There is an unpublished fix that can solve the error.  Tobenefit from this fix, you'll have to install the latest dev version like this
+
+`cordova platform remove ios && cordova platform add https://github.com/apache/cordova-ios.git`
+
+And you need to add a build.json file to your project root that looks like this
+
+`{`
+  `"ios": {`
+    `"debug": {`
+      `"developmentTeam": "YOURTEAMID"`
+    `},`
+    `"release": {`
+      `"developmentTeam": "YOURTEAMID"`
+    `}`
+  `}`
+`}`
+
+You can get a Team ID here: [https://developer.apple.com/account/#/membership](https://developer.apple.com/account/#/membership)
+
+Now run your build as described below.
+
+###Test the App
 The SDK comes bundled with emulators that execute a device image, so that you can launch the app from the home screen and see how it interacts with many platform features. Run the following command such to rebuild the app and view it within the platform's emulator:
 
 `$ cordova emulate ios`
@@ -66,31 +87,37 @@ Alternately, you can plug the handset into your computer and test the app direct
 
 `$ cordova run ios`
 
-Add Plugins
-You can modify the default generated app to take advantage of standard web technologies, but for the app to access device-level features, you need to add plugins.  A plugin exposes a Javascript API for native SDK functionality. Plugins are typically hosted on npm and you can search for them on the plugin search page.  For this project we will install geolocation.
-$ cordova plugin add cordova-plugin-geolocation
-Fetching plugin "cordova-plugin-geolocation@~2.1.0" via npm
-Installing "cordova-plugin-geolocation" for ios
+###Add Plugins
 
-Gotchas
+For the app to access device-level features, you need to add plugins.  Run the following command to install the geolocation plugin that is required for the project.
+
+`$ cordova plugin add cordova-plugin-geolocation`
+
+##Gotchas 
 * CORS
 * IOS security and http-equiv="Content-Security-Policy”
 * Cordova.js is missing!
 * Not all functionality is present in each platform - check the docs!
 
-Installing Node.js Components
+##Installing Node.js Components
 
 The Beholder application uses Node.js/Express for its REST functionality.  You will need to have Node.js and NPM already installed to get started.  After initializing your project with NPM move on to the next step.
 
-Installing Express.js and other plugins
+###Installing Express.js and other plugins
 From the command line, navigate to your application directory and run the following commands:
 
 Express.js will be our web-server:
-$ npm install express —save
+
+`$ npm install express —save`
+
 Body-parser (optional) will be used to parse our JSON:
-$ npm install body-parser —save
-Morgan (optional) will be used as our logging tool will be used to parse our JSON:
-$ npm install body-parser —save
+
+`$ npm install body-parser —save`
+
+Morgan (optional) will be used as our logging tool:
+
+`$ npm install body-parser —save`
+
 Mongodb will be used as our database.  This can be replaced with any database of your choosing:
 $ npm install mongodb —save
 Nodemon (optional) will be used to run the Node.js application:
