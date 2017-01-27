@@ -44,8 +44,8 @@ Running commands to add or remove platforms affects the contents of the project'
 ####Install pre-requisites for building
 
 To build and run apps, you need to install SDKs for each platform you wish to target. Alternatively, if you are using browser for development you can use browser platform which does not require any platform SDKs.  To check if you satisfy requirements for building the platform:
-$ cordova requirements
 
+`$ cordova requirements`
     `Requirements check results for ios:`
     `Apple OS X: not installed`
     `Cordova tooling for iOS requires Apple OS X`
@@ -59,19 +59,19 @@ Run the following command to build the project:
 
 Error ios 10 needs code signing.  There is an unpublished fix that can solve the error.  Tobenefit from this fix, you'll have to install the latest dev version like this
 
-`cordova platform remove ios && cordova platform add https://github.com/apache/cordova-ios.git`
+`$ cordova platform remove ios && cordova platform add https://github.com/apache/cordova-ios.git`
 
 And you need to add a build.json file to your project root that looks like this
 
 `{`
-`  "ios": {`
-`    "debug": {`
-`      "developmentTeam": "YOURTEAMID"`
-`    },`
-`    "release": {`
-`      "developmentTeam": "YOURTEAMID"`
-`    }`
-`  }`
+  `"ios": {`
+    `"debug": {`
+      `"developmentTeam": "YOURTEAMID"`
+    `},`
+    `"release": {`
+      `"developmentTeam": "YOURTEAMID"`
+    `}`
+  `}`
 `}`
 
 You can get a Team ID here: [https://developer.apple.com/account/#/membership](https://developer.apple.com/account/#/membership)
@@ -118,58 +118,14 @@ Morgan (optional) will be used as our logging tool:
 
 `$ npm install body-parser —save`
 
-Mongodb will be used as our database.  This can be replaced with any database of your choosing:
-$ npm install mongodb —save
+**Mongodb** will be used as our database to take advantage of its native geosearch capabilities in the future:
+
+`$ npm install mongodb —save`
+
 Nodemon (optional) will be used to run the Node.js application:
-$ npm install nodemon —save-dev
+
+`$ npm install nodemon —save-dev`
 
 
 Notes:  we will use mongodb for time stamping  since we can get it from the _id and geo-search
-
-Error ios 10 needs code signing.  There is an unpublished fix that can solve the error.  Tobenefit from this fix, you'll have to install the latest dev version like this
-
-cordova platform remove ios && cordova platform add https://github.com/apache/cordova-ios.git
-And you need to add a build.json file to your project root that looks like this
-
-{
-  "ios": {
-    "debug": {
-      "developmentTeam": "YOURTEAMID"
-    },
-    "release": {
-      "developmentTeam": "YOURTEAMID"
-    }
-  }
-}
-You can get your Team ID here: https://developer.apple.com/account/#/membership
-
-Now run your build
-
-cordova run ios —device 
- <icon src="res/ios/icon-60@3x.png" width="180" height="180" />
-        <!-- iOS 7.0+ -->
-        <!-- iPhone / iPod Touch  -->
-        <icon src="res/ios/icon-60.png" width="60" height="60" />
-        <icon src="res/ios/icon-60@2x.png" width="120" height="120" />
-        <!-- iPad -->
-        <icon src="res/ios/icon-76.png" width="76" height="76" />
-        <icon src="res/ios/icon-76@2x.png" width="152" height="152" />
-        <!-- Spotlight Icon -->
-        <icon src="res/ios/icon-40.png" width="40" height="40" />
-        <icon src="res/ios/icon-40@2x.png" width="80" height="80" />
-        <!-- iOS 6.1 -->
-        <!-- iPhone / iPod Touch -->
-        <icon src="res/ios/icon.png" width="57" height="57" />
-        <icon src="res/ios/icon@2x.png" width="114" height="114" />
-        <!-- iPad -->
-        <icon src="res/ios/icon-72.png" width="72" height="72" />
-        <icon src="res/ios/icon-72@2x.png" width="144" height="144" />
-        <!-- iPhone Spotlight and Settings Icon -->
-        <icon src="res/ios/icon-small.png" width="29" height="29" />
-        <icon src="res/ios/icon-small@2x.png" width="58" height="58" />
-        <!-- iPad Spotlight and Settings Icon -->
-        <icon src="res/ios/icon-50.png" width="50" height="50" />
-        <icon src="res/ios/icon-50@2x.png" width="100" height="100" />
-        <!-- iPad Pro -->
-        <icon src="res/ios/icon-83.5@2x.png" width="167" height="167” />
 
