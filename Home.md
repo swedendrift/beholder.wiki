@@ -4,7 +4,8 @@
 
 ###Installing the Cordova CLI  
 
-To install the cordova command-line tool, follow these steps:
+
+To install the cordova command-line tool, visit the [Cordova project website](https://cordova.apache.org/) or follow these steps:
 
 + Download and install Node.js. After completing the installation you should be able to invoke node and npm on your command line.
 
@@ -51,14 +52,19 @@ $ cordova requirements
     `Error: Some of requirements check failed`
 
 ##Build the App
-By default, cordova create script generates a skeletal web-based application whose start page is the project's www/index.html file. Any initialization should be specified as part of the deviceready event handler defined in www/js/index.js.  Run the following command to build the project for ios:
-$ cordova build ios
 
-Test the App
-The SDK for mobile platforms often come bundled with emulators that execute a device image, so that you can launch the app from the home screen and see how it interacts with many platform features. Run a command such as the following to rebuild the app and view it within a specific platform's emulator:
-$ cordova emulate android
+Run the following command to build the project:
+
+`$ cordova build ios`
+
+##Test the App
+The SDK comes bundled with emulators that execute a device image, so that you can launch the app from the home screen and see how it interacts with many platform features. Run the following command such to rebuild the app and view it within the platform's emulator:
+
+`$ cordova emulate ios`
+
 Alternately, you can plug the handset into your computer and test the app directly:
-$ cordova run ios
+
+`$ cordova run ios`
 
 Add Plugins
 You can modify the default generated app to take advantage of standard web technologies, but for the app to access device-level features, you need to add plugins.  A plugin exposes a Javascript API for native SDK functionality. Plugins are typically hosted on npm and you can search for them on the plugin search page.  For this project we will install geolocation.
