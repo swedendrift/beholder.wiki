@@ -23,7 +23,7 @@ Go to the directory where you maintain your source code, and create a cordova pr
 
 This creates the required directory structure for your cordova app. By default, the cordova create script generates a skeletal web-based application whose home page is the project's www/index.html file.
 
-     `cordova create path [id [name]]`
+     `$cordova create path [id [name]]`
 
 ###Add Platforms
 
@@ -63,16 +63,16 @@ Error ios 10 needs code signing.  There is an unpublished fix that can solve the
 
 And you need to add a build.json file to your project root that looks like this
 
-`{`
-  `"ios": {`
-    `"debug": {`
-      `"developmentTeam": "YOURTEAMID"`
-    `},`
-    `"release": {`
-      `"developmentTeam": "YOURTEAMID"`
-    `}`
-  `}`
-`}`
+`${
+   "ios": {
+     "debug": {
+       "developmentTeam": "YOURTEAMID"
+     },
+     "release": {
+       "developmentTeam": "YOURTEAMID"
+     }
+   }
+ }`
 
 You can get a Team ID here: [https://developer.apple.com/account/#/membership](https://developer.apple.com/account/#/membership)
 
