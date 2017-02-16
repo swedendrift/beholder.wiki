@@ -5,7 +5,7 @@
 ###Installing the Cordova CLI  
 
 
-To install the cordova command-line tool, visit the [Cordova project website](https://cordova.apache.org/) or follow these steps:
+Apache Cordova has two development paths: one that is provides a common build environment for all platforms; a second another where the build process is up to you.  There is an tradeoff with features and compatibility.  Since Beholder (for the moment) is simple app on the tracked device, the app only uses the common features available to the managed build.  The following steps are from the Apache Cordova site with my observations and edits. To install the cordova command-line tool, visit the [Cordova project website](https://cordova.apache.org/) or follow these steps:
 
 + Download and install Node.js. After completing the installation you should be able to invoke node and npm on your command line.
 
